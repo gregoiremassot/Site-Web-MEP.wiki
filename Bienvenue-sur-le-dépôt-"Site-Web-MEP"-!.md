@@ -14,5 +14,7 @@ Ce site web tourne sous Wordpress et le thème Jupiter acheté sur la plateforme
 
 ## A quelle occasion ?
 
-Le site web de MEP 
+Le site web de MEP existe depuis 2008 et avait été pour la dernière mis à jour en 2012. Il nécessitait un coup de jeune avec des outils modernes et faciles à prendre en main afin d'améliorer l'image de marque de la junior.
+
+L'équipe a travaillé dessus de Décembre 2015 à Mars 2016.
 
