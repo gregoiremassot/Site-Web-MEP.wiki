@@ -4,7 +4,7 @@
 
 ## C'est quoi ?
 
-Il s'agit du site commercial de Mines Études et Projets, le Junior-Entreprise de l'école des Mines de Saint-Étienne.
+Il s'agit du site commercial de Mines Études et Projets, la Junior-Entreprise de l'école des Mines de Saint-Étienne.
 
 En quelques mots, une Junior-Entreprise est une association étudiante à but économique mais non lucratif et dépendant d'un établissement d'enseignement supérieur. Les étudiants de cette association démarchent les entreprises et leurs proposent des études répondant à leur besoin qui seront réalisées par les étudiants de l'école (membres de la Junior ou non).
 
