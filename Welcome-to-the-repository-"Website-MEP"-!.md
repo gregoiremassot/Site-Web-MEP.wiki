@@ -4,9 +4,9 @@
 
 ## What is it ?
 
-It's the commercial website of the Mines Études et projets, the "Junior-Entreprise" at the École des Mines de Saint-Étienne. 
+It's the commercial website of the _Mines Études et Projets_, the "Junior-Entreprise" at the École des Mines de Saint-Étienne. 
 
-In a few words, the students run their own company, sollicit and perform interesting projects for firms in the area. Their work is supervised by the CNJE, the french confederation gathering theses associations under the label "Junior-Entreprises".
+In a few words, the students run their own company, solicit and perform interesting projects for firms in the area. Their work is supervised by the CNJE, the French confederation gathering these associations under the label "Junior-Entreprises".
 
 The confederation checks with a yearly audit that the Junior-Entreprises are abiding the law and give them best practices.
 
@@ -16,6 +16,6 @@ This website runs with wordpress and the Jupiter theme bought on the envato mark
 
 ## On what occasion ?
 
-The website is online since 2008 and was updated in 2012 with Joomla. It was necessary to modernize the website with up-to-date and ergonomic tools to improve the corporate identity of the Junior-Entreprise.
+The website is online since 2008 and was updated in 2012 with Joomla. It was necessary to modernise the website with up-to-date and ergonomic tools to improve the corporate identity of the Junior-Entreprise.
 
-I worked on that project with the team from december 2015 to march 2016
+I worked on that project with the team from December 2015 to March 2016
